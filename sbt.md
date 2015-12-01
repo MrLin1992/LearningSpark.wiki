@@ -28,6 +28,10 @@
 seq(npSettings:_*)
 
 (NpKeys.defaults in (Compile, NpKeys.np)) ~= {
-  _.copy(org="me.lessis", version="0.1.0-SNAPSHOT")
+  _.copy(org="com.hh", version="0.1.0-SNAPSHOT")
 }
 ```
+
+- 5.2 新建一个文件夹
+- 5.3 在命令行打开该文件夹，输入命令```sbt```，进入sbt控制台
+- 5.4 输入命令```np name:my-scala-application```，新建一个名为my-scala-application的sbt项目

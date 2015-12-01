@@ -19,3 +19,15 @@
 - 4.5 更新依赖时，在build.sbt中添加依赖信息，然后在sbt控制台中输入命令```update```,```eclipse```
 - 详情见[scala IDE官网](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)
 
+### 5.新建sbt项目
+- 5.1 使用np插件(生成目录结构)
+  - 在3.1的```plugins.sbt```里添加：```addSbtPlugin("me.lessis" % "np" % "0.2.0")```
+  - 在```~/.sbt/0.13```目录下新建np.sbt，添加```seq(npSettings: _*)```
+  - 还可以在上面的np.sbt中为org、version等设置默认值
+```scala
+seq(npSettings:_*)
+
+(NpKeys.defaults in (Compile, NpKeys.np)) ~= {
+  _.copy(org="me.lessis", version="0.1.0-SNAPSHOT")
+}
+```

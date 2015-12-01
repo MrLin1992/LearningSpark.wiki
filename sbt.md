@@ -18,6 +18,7 @@
 - 4.4 在scala IDE中导入项目：File → Import → General/Existing Project into Workspace
 - 4.5 更新依赖时，①在build.sbt中添加依赖信息，然后在sbt控制台中输入命令②```update```,③```eclipse``` 
 - 详情见[scala IDE官网](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)
+
 **注：**在```[你所安装的sbt路径]/sbt/conf/sbtopts```中添加
 ```scala
 [repositories]

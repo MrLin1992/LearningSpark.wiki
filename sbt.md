@@ -16,5 +16,5 @@
 - 4.2 输入命令```sbt```，进入sbt控制台
 - 4.3 输入命令```eclipse```，构建项目
 - 4.4 在scala IDE中导入项目：File → Import → General/Existing Project into Workspace
- - 详情见[scala IDE官网](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)
+- 详情见[scala IDE官网](http://scala-ide.org/docs/current-user-doc/gettingstarted/index.html)
 

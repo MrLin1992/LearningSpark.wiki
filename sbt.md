@@ -31,7 +31,6 @@
   - 在3.1的```plugins.sbt```里添加：```addSbtPlugin("me.lessis" % "np" % "0.2.0")```
   - 在```~/.sbt/0.13```目录下新建np.sbt，添加```seq(npSettings: _*)```
   - 还可以在上面的np.sbt中为org、version等设置默认值
-  - 详情见[https://github.com/softprops/np](https://github.com/softprops/np)
 ```scala
 seq(npSettings:_*)
 
@@ -39,6 +38,7 @@ seq(npSettings:_*)
   _.copy(org="com.hh", version="0.1.0-SNAPSHOT")
 }
 ```
+  - 详情见[https://github.com/softprops/np](https://github.com/softprops/np)
 
 - 5.2 新建一个文件夹
 - 5.3 在命令行打开该文件夹，输入命令```sbt```，进入sbt控制台

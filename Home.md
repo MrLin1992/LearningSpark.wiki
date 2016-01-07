@@ -5,3 +5,8 @@
 ##java学习资料整理：
 
 ### [1.设计模式](pattern)
+### java博客整理
+
+http://blog.csdn.net/chenssy
+
+

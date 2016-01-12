@@ -15,4 +15,6 @@ http://blog.csdn.net/zhangerqing?viewmode=list
 
 [源码解读](http://dongxicheng.org/mapreduce-nextgen/how-to-read-hadoop-code-effectively/)
 
+[RPC](http://blog.csdn.net/mindfloating/article/details/39473807)
+
 

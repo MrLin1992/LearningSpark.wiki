@@ -11,6 +11,8 @@ http://blog.csdn.net/chenssy
 
 http://blog.csdn.net/zhangerqing?viewmode=list
 
+http://www.cnblogs.com/dolphin0520/
+
 ### 3.hadoop学习资料整理
 
 [源码解读](http://dongxicheng.org/mapreduce-nextgen/how-to-read-hadoop-code-effectively/)

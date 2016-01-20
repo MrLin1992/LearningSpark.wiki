@@ -23,4 +23,6 @@ http://dongxicheng.org/
 
 [docker搭建hadoop集群](http://www.tashan10.com/)
 
+[docker学习](http://dockerpool.com/static/books/docker_practice/introduction/what.html)
+
 

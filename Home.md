@@ -13,6 +13,8 @@ http://blog.csdn.net/zhangerqing?viewmode=list
 
 http://www.cnblogs.com/dolphin0520/
 
+http://blog.csdn.net/lu8000/article/category/1255510
+
 [动态代理](http://www.cnblogs.com/xiaoluo501395377/p/3383130.html)
 
 ### 3.hadoop学习资料整理
